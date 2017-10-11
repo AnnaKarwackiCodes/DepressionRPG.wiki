@@ -1,7 +1,7 @@
 # The Team
 
-## Anna Karwacki
+### Anna Karwacki
 
-## Bennoni Thomas
+### Bennoni Thomas
 
-## Ryan MacKenzie
+### Ryan MacKenzie
